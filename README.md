@@ -103,3 +103,7 @@ To modify the list of papers to fetch, simply edit the **fetch_bibs.py** file an
 ## 🔗 Contributions & Feedback  
 
 Feel free to submit issues or contribute to this project! 🚀  
+
+## License
+
+This project is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE). This is a source-available license, not an OSI-approved open-source license. See [LICENSE](LICENSE) for the full terms.
